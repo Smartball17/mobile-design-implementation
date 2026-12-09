@@ -1,0 +1,67 @@
+{
+  "skill": "mobile-design-implementation",
+  "version": "0.1.0",
+  "repository": "https://github.com/Smartball17/mobile-design-implementation",
+  "academy_project": "https://academy.manus.im/projects/01a1b083-620e-7e0f-a03d-c4f72f4b5164",
+  "visibility": "public (proposed; not published)",
+  "license": "MIT (proposed; exact copyright notices in LICENSE)",
+  "skill_package": "dist/mobile-design-implementation-v0.1.0.skill",
+  "skill_package_sha256": "1ae11e2c66ea76852cae6224f649bf6da99a94d1a37bafc370f5b425bf59ebfb",
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "c0497197219bdbb1b2bd94090f6f47bc976993e2da5b4bfae8671520234084d5",
+      "size_bytes": 404
+    },
+    {
+      "path": "LICENSE",
+      "sha256": "ff126e3e70905083ae0c29cf6062cc72ce26bdb94a574e3f9e22a6da91f159c2",
+      "size_bytes": 1153
+    },
+    {
+      "path": "PROVENANCE.md",
+      "sha256": "ad3db0ac344a4dd8d79f4340f6af5d00d62c84165312b69394afa7c3a2e731ac",
+      "size_bytes": 628
+    },
+    {
+      "path": "README.md",
+      "sha256": "9b6d61fe1018c440cd547e5f28fb91278a3113f3cf35d39926753402cdd7aac4",
+      "size_bytes": 1494
+    },
+    {
+      "path": "TEST-REPORT.md",
+      "sha256": "ee520c8af60b1ecb8a340bdf688490cd8522813d9385d281e40d91272f85d5c7",
+      "size_bytes": 1023
+    },
+    {
+      "path": "dist/mobile-design-implementation-v0.1.0.skill",
+      "sha256": "1ae11e2c66ea76852cae6224f649bf6da99a94d1a37bafc370f5b425bf59ebfb",
+      "size_bytes": 7873
+    },
+    {
+      "path": "skill/LICENSE",
+      "sha256": "ff126e3e70905083ae0c29cf6062cc72ce26bdb94a574e3f9e22a6da91f159c2",
+      "size_bytes": 1153
+    },
+    {
+      "path": "skill/SKILL.md",
+      "sha256": "d7d0e68c4cd31e6c86eec32ae39d0bed22c168525efee3a859740a2a3675c84a",
+      "size_bytes": 5014
+    },
+    {
+      "path": "skill/THIRD_PARTY_NOTICES.md",
+      "sha256": "075d0e0a1e0613d879da5836c7eeea8bf44ea44f2d5791c5041539c034f02dec",
+      "size_bytes": 1154
+    },
+    {
+      "path": "skill/references/native-porting-checklist.md",
+      "sha256": "cde44426b369e595132082bcd940ece4217680e76db7e4b5f6986ea88047c336",
+      "size_bytes": 5559
+    },
+    {
+      "path": "skill/references/verification-record.md",
+      "sha256": "1ef0636e53ab8308baf3cfedfe999e1869dbade4e7b95339dec377a7b916b995",
+      "size_bytes": 1791
+    }
+  ]
+}
